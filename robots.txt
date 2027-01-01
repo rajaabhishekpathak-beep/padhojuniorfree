@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://geniuspadhai.web.app/sitemap.xml

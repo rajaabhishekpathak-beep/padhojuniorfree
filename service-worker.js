@@ -1,6 +1,6 @@
 // Padho Junior Free - offline support (PWA)
 // Bump VERSION when the cached file list changes.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = 'padho-junior-' + VERSION;
 
 const CORE = [
@@ -16,20 +16,16 @@ const CORE = [
 // Audio lessons: cached one by one so a single missing file
 // can never stop the whole offline install.
 const AUDIO = [
-  'audio/maths-class5-ch1.mp3',
-  'audio/maths-class5-ch2.mp3',
-  'audio/maths-class5-ch3.mp3',
-  'audio/maths-class5-ch4.mp3',
-  'audio/maths-class5-ch5.mp3',
-  'audio/maths-class5-ch6.mp3',
-  'audio/maths-class5-ch7.mp3',
-  'audio/maths-class5-ch8.mp3',
-  'audio/maths-class5-ch9.mp3',
-  'audio/maths-class5-ch10.mp3',
-  'audio/maths-class5-ch11.mp3',
-  'audio/maths-class5-ch12.mp3',
-  'audio/maths-class5-ch13.mp3',
-  'audio/maths-class5-ch14.mp3'
+  'audio/bihar-board-update.mp3',
+  'audio/dimag-tez.mp3',
+  'audio/feedback-intro.mp3',
+  'audio/gyan-intro.mp3',
+  'audio/home-intro.mp3',
+  'audio/padhai-intro.mp3',
+  'audio/quiz-intro.mp3',
+  'audio/roj-thoda-sikho.mp3',
+  'audio/surakshit-internet.mp3',
+  'audio/whiteboard-intro.mp3'
 ];
 
 self.addEventListener('install', (event) => {

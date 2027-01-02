@@ -110,9 +110,9 @@ var btn=document.createElement('button');
 btn.id='gov-books-btn';btn.type='button';
 var sample=nav.querySelector('button');
 if(sample)btn.className=sample.className;
-btn.innerHTML='📖<span>सरकारी पुस्तकें</span>';
+btn.innerHTML='<span class="emo">📖</span>सरकारी पुस्तकें';
 btn.setAttribute('aria-label','सरकारी पुस्तकें');
-nav.appendChild(btn);
+var holder=nav.querySelector('.bottom-in')||nav;if(holder!==nav)holder.style.gridTemplateColumns='repeat(11,1fr)';holder.appendChild(btn);
 var data=null,currentClass=1,loaded=false;
 var listEl=panel.querySelector('.gb-list'),countEl=panel.querySelector('.gb-count'),classesEl=panel.querySelector('.gb-classes'),searchEl=panel.querySelector('.gb-search');
 function render(){
@@ -148,10 +148,10 @@ render();
 searchEl.addEventListener('input',render);
 btn.addEventListener('click',function(){
 main.style.display='none';panel.style.display='block';
-Array.prototype.forEach.call(nav.querySelectorAll('button'),function(b){b.classList.remove('active');});
-btn.classList.add('active');load();window.scrollTo(0,0);
+Array.prototype.forEach.call(nav.querySelectorAll('button'),function(b){b.classList.remove('on');});
+btn.classList.add('on');load();window.scrollTo(0,0);
 });
 Array.prototype.forEach.call(nav.querySelectorAll('button'),function(b){
-if(b!==btn)b.addEventListener('click',function(){panel.style.display='none';main.style.display='';btn.classList.remove('active');});
+if(b!==btn)b.addEventListener('click',function(){panel.style.display='none';main.style.display='';btn.classList.remove('on');});
 });
 })();

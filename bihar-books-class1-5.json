@@ -1,0 +1,1861 @@
+{
+  "source_note": "Chapter titles compiled 2027-01-02 from BSTBPC (bstbpc.bihar.gov.in) chapter-PDF listings as indexed in class-wise tables linking directly to official BSTBPC files (ncertbookspdf.com class 1-5 pages, updated 2026-12-24), cross-checked with e-LOTS (bepclots.bihar.gov.in) official listings. e-LOTS lists revised 'New Book from 2025-2026' editions (e.g. Class 1 Nav Ankur/New Blossom, Class 3-5 new books) alongside old books; chapter-level contents of revised editions could not be fully verified, so titles below are the BSTBPC-listed editions. Partial lists: Class 1 Hindi chapters 21 and 23 files do not open on BSTBPC and titles unverified (omitted); Class 2 Ganit only worksheet parts 2,3,8 verified online (parts 1,4-7 files do not open); Class 2 English parts 3-5 files do not open (omitted); Class 4 Kompal chapters 11-21 cross-checked from secondary chapter lists (BSTBPC online files only cover 1-10); Class 5 Blossom contents page shows 20 lessons, titles verified up to 17 plus Read and Enjoy (18-20 numbering unverified). pdf_url left null: BSTBPC chapter PDF URLs use encrypted parameters and were not individually opened; use official_url (e-LOTS class page) to reach books. Class 1 also has Hindi Workbook (25 weeks) and Blossom English workbook parts on BSTBPC.",
+  "classes": [
+    {
+      "class": 1,
+      "subjects": [
+        {
+          "subject": "हिंदी",
+          "book": "अंकुर हिंदी",
+          "official_url": "http://bepclots.bihar.gov.in/category/class-i/",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "हँसते-खेलते",
+              "pdf_url": null
+            },
+            {
+              "no": 2,
+              "title": "हमारा गाँव",
+              "pdf_url": null
+            },
+            {
+              "no": 3,
+              "title": "हमारा शहर",
+              "pdf_url": null
+            },
+            {
+              "no": 4,
+              "title": "प्रार्थना",
+              "pdf_url": null
+            },
+            {
+              "no": 5,
+              "title": "आओ खेलें खेल",
+              "pdf_url": null
+            },
+            {
+              "no": 6,
+              "title": "चंदा मामा",
+              "pdf_url": null
+            },
+            {
+              "no": 7,
+              "title": "धम्मक-धम्मक",
+              "pdf_url": null
+            },
+            {
+              "no": 8,
+              "title": "पुनरावर्तन",
+              "pdf_url": null
+            },
+            {
+              "no": 9,
+              "title": "पतंग",
+              "pdf_url": null
+            },
+            {
+              "no": 10,
+              "title": "मन करता है",
+              "pdf_url": null
+            },
+            {
+              "no": 11,
+              "title": "पुनरावर्तन",
+              "pdf_url": null
+            },
+            {
+              "no": 12,
+              "title": "आलू का पराठा (भाग 1)",
+              "pdf_url": null
+            },
+            {
+              "no": 13,
+              "title": "आलू का पराठा (भाग 2)",
+              "pdf_url": null
+            },
+            {
+              "no": 14,
+              "title": "आलू का पराठा (भाग 3)",
+              "pdf_url": null
+            },
+            {
+              "no": 15,
+              "title": "पटना का चिड़ियाघर",
+              "pdf_url": null
+            },
+            {
+              "no": 16,
+              "title": "चालाक चीकू (भाग 1)",
+              "pdf_url": null
+            },
+            {
+              "no": 17,
+              "title": "चालाक चीकू (भाग 2)",
+              "pdf_url": null
+            },
+            {
+              "no": 18,
+              "title": "पुनरावर्तन",
+              "pdf_url": null
+            },
+            {
+              "no": 19,
+              "title": "हरे पेड़ (भाग 1)",
+              "pdf_url": null
+            },
+            {
+              "no": 20,
+              "title": "हरे पेड़ (भाग 2)",
+              "pdf_url": null
+            },
+            {
+              "no": 22,
+              "title": "लालची कुत्ता",
+              "pdf_url": null
+            },
+            {
+              "no": 24,
+              "title": "दो दोस्त",
+              "pdf_url": null
+            },
+            {
+              "no": 25,
+              "title": "शेर और सियार (भाग 1)",
+              "pdf_url": null
+            },
+            {
+              "no": 26,
+              "title": "शेर और सियार (भाग 2)",
+              "pdf_url": null
+            },
+            {
+              "no": 27,
+              "title": "पुनरावर्तन",
+              "pdf_url": null
+            }
+          ]
+        },
+        {
+          "subject": "गणित",
+          "book": "अंकुर गणित",
+          "official_url": "https://bstbpc.bihar.gov.in/Books.aspx?class=RnuNaSc5SSohW0OcBx58WQ==&subject=0tY1Sdq5ycc0qGO1uIArkg==",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "समानता, बड़ा-छोटा",
+              "pdf_url": null
+            },
+            {
+              "no": 2,
+              "title": "एक-एक की संगतता",
+              "pdf_url": null
+            },
+            {
+              "no": 3,
+              "title": "संख्याएँ 1 से 3",
+              "pdf_url": null
+            },
+            {
+              "no": 4,
+              "title": "छोटी-बड़ी संख्या और अन्तर",
+              "pdf_url": null
+            },
+            {
+              "no": 5,
+              "title": "सबसे छोटी, सबसे बड़ी संख्या",
+              "pdf_url": null
+            },
+            {
+              "no": 6,
+              "title": "संख्याएँ 6 से 9",
+              "pdf_url": null
+            },
+            {
+              "no": 7,
+              "title": "छोटी-बड़ी संख्या और अन्तर (9 तक)",
+              "pdf_url": null
+            },
+            {
+              "no": 8,
+              "title": "सबसे छोटी, सबसे बड़ी संख्या (9 तक)",
+              "pdf_url": null
+            },
+            {
+              "no": 9,
+              "title": "बढ़ता और घटता क्रम",
+              "pdf_url": null
+            },
+            {
+              "no": 10,
+              "title": "संख्या शून्य (0)",
+              "pdf_url": null
+            },
+            {
+              "no": 11,
+              "title": "संख्या 1 से 9 का पुनरावर्तन",
+              "pdf_url": null
+            },
+            {
+              "no": 12,
+              "title": "जोड़",
+              "pdf_url": null
+            },
+            {
+              "no": 13,
+              "title": "घटाव",
+              "pdf_url": null
+            },
+            {
+              "no": 14,
+              "title": "जोड़ में क्रम के नियम",
+              "pdf_url": null
+            },
+            {
+              "no": 15,
+              "title": "जोड़ (अंगुली की मदद से)",
+              "pdf_url": null
+            },
+            {
+              "no": 16,
+              "title": "संख्याएँ 13, 14, 15",
+              "pdf_url": null
+            },
+            {
+              "no": 17,
+              "title": "छोटी-बड़ी संख्या और अन्तर (दहाई-इकाई)",
+              "pdf_url": null
+            },
+            {
+              "no": 18,
+              "title": "सबसे छोटी, सबसे बड़ी संख्या (दहाई-इकाई)",
+              "pdf_url": null
+            },
+            {
+              "no": 19,
+              "title": "गिनती (अंगुलीकट की मदद से)",
+              "pdf_url": null
+            },
+            {
+              "no": 20,
+              "title": "उल्टी गिनती",
+              "pdf_url": null
+            },
+            {
+              "no": 21,
+              "title": "संख्या 11 से 20 का पुनरावर्तन",
+              "pdf_url": null
+            },
+            {
+              "no": 22,
+              "title": "घटता क्रम",
+              "pdf_url": null
+            }
+          ]
+        },
+        {
+          "subject": "English",
+          "book": "Blossom English 1",
+          "official_url": "https://bstbpc.bihar.gov.in/Books.aspx?class=RnuNaSc5SSohW0OcBx58WQ==&subject=sR2ZGWyVdpZJ86NC0B3/kg==",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "This is Me",
+              "pdf_url": null
+            },
+            {
+              "no": 2,
+              "title": "Clothes We Wear",
+              "pdf_url": null
+            },
+            {
+              "no": 3,
+              "title": "My Family",
+              "pdf_url": null
+            },
+            {
+              "no": 4,
+              "title": "Things at Home",
+              "pdf_url": null
+            },
+            {
+              "no": 5,
+              "title": "In the Kitchen",
+              "pdf_url": null
+            },
+            {
+              "no": 6,
+              "title": "Let's Sing A, B, C",
+              "pdf_url": null
+            },
+            {
+              "no": 7,
+              "title": "In the Morning",
+              "pdf_url": null
+            },
+            {
+              "no": 8,
+              "title": "The Lion and the Mouse",
+              "pdf_url": null
+            },
+            {
+              "no": 9,
+              "title": "Let's Learn D, E, F",
+              "pdf_url": null
+            },
+            {
+              "no": 10,
+              "title": "Animals Around Us",
+              "pdf_url": null
+            },
+            {
+              "no": 11,
+              "title": "Let's Learn G, H, I",
+              "pdf_url": null
+            },
+            {
+              "no": 12,
+              "title": "Colours We See",
+              "pdf_url": null
+            },
+            {
+              "no": 13,
+              "title": "Let's Learn J, K, L",
+              "pdf_url": null
+            },
+            {
+              "no": 14,
+              "title": "The Ant and the Bird",
+              "pdf_url": null
+            },
+            {
+              "no": 15,
+              "title": "Let's Learn M, N, O",
+              "pdf_url": null
+            },
+            {
+              "no": 16,
+              "title": "Number Song",
+              "pdf_url": null
+            },
+            {
+              "no": 17,
+              "title": "Let's Learn P, Q, R",
+              "pdf_url": null
+            },
+            {
+              "no": 18,
+              "title": "Let's Learn S, T, U",
+              "pdf_url": null
+            },
+            {
+              "no": 19,
+              "title": "Let's Learn V, W, X",
+              "pdf_url": null
+            },
+            {
+              "no": 20,
+              "title": "Let's Learn Y, Z",
+              "pdf_url": null
+            },
+            {
+              "no": 21,
+              "title": "Let's Learn…",
+              "pdf_url": null
+            },
+            {
+              "no": 22,
+              "title": "Letters in Pair",
+              "pdf_url": null
+            },
+            {
+              "no": 23,
+              "title": "This and That",
+              "pdf_url": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class": 2,
+      "subjects": [
+        {
+          "subject": "हिंदी",
+          "book": "अंकुर हिंदी 2",
+          "official_url": "http://bepclots.bihar.gov.in/",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "हँसते-खेलते",
+              "pdf_url": null
+            },
+            {
+              "no": 2,
+              "title": "चित्रपठन",
+              "pdf_url": null
+            },
+            {
+              "no": 3,
+              "title": "कौआ और लोमड़ी",
+              "pdf_url": null
+            },
+            {
+              "no": 4,
+              "title": "नानी तेरी मोरनी",
+              "pdf_url": null
+            },
+            {
+              "no": 5,
+              "title": "प्रभु मेरा जीवन हो सुंदर",
+              "pdf_url": null
+            },
+            {
+              "no": 6,
+              "title": "पुनरावर्तन",
+              "pdf_url": null
+            },
+            {
+              "no": 7,
+              "title": "प्यासा कौआ",
+              "pdf_url": null
+            },
+            {
+              "no": 8,
+              "title": "दो बकरियाँ",
+              "pdf_url": null
+            },
+            {
+              "no": 9,
+              "title": "बहुत हुआ",
+              "pdf_url": null
+            },
+            {
+              "no": 10,
+              "title": "भालू ने खेली फुटबॉल",
+              "pdf_url": null
+            },
+            {
+              "no": 11,
+              "title": "पुनरावर्तन",
+              "pdf_url": null
+            },
+            {
+              "no": 12,
+              "title": "किसान, भालू और आलू",
+              "pdf_url": null
+            },
+            {
+              "no": 13,
+              "title": "अगर पेड़ भी चलते होते",
+              "pdf_url": null
+            },
+            {
+              "no": 14,
+              "title": "हाँ जी हाँ, ना जी ना",
+              "pdf_url": null
+            },
+            {
+              "no": 15,
+              "title": "पुनरावर्तन",
+              "pdf_url": null
+            },
+            {
+              "no": 16,
+              "title": "कितने कौए",
+              "pdf_url": null
+            },
+            {
+              "no": 17,
+              "title": "चूँ-चूँ की टोपी",
+              "pdf_url": null
+            },
+            {
+              "no": 18,
+              "title": "मेला",
+              "pdf_url": null
+            },
+            {
+              "no": 19,
+              "title": "निशा की चिट्ठी",
+              "pdf_url": null
+            },
+            {
+              "no": 20,
+              "title": "पुनरावर्तन",
+              "pdf_url": null
+            },
+            {
+              "no": 21,
+              "title": "होली",
+              "pdf_url": null
+            },
+            {
+              "no": 22,
+              "title": "बंदर की टोपी",
+              "pdf_url": null
+            },
+            {
+              "no": 23,
+              "title": "पहेलियाँ",
+              "pdf_url": null
+            },
+            {
+              "no": 24,
+              "title": "इच्छा",
+              "pdf_url": null
+            },
+            {
+              "no": 25,
+              "title": "पुनरावर्तन",
+              "pdf_url": null
+            }
+          ]
+        },
+        {
+          "subject": "गणित",
+          "book": "अंकुर गणित 2",
+          "official_url": "http://bepclots.bihar.gov.in/",
+          "chapters": [
+            {
+              "no": 2,
+              "title": "Worksheets, Days 26-50",
+              "pdf_url": null
+            },
+            {
+              "no": 3,
+              "title": "Worksheets, Days 51-75",
+              "pdf_url": null
+            },
+            {
+              "no": 8,
+              "title": "Worksheets from Day 176 and group activities",
+              "pdf_url": null
+            }
+          ]
+        },
+        {
+          "subject": "English",
+          "book": "Blossom English 2",
+          "official_url": "http://bepclots.bihar.gov.in/",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "ABC Green Green Tree, Hop Hop Hop (Days 1-13)",
+              "pdf_url": null
+            },
+            {
+              "no": 2,
+              "title": "Pretty Parrot onwards (from Day 14)",
+              "pdf_url": null
+            },
+            {
+              "no": 6,
+              "title": "Where is Mummy? (Days 82-90)",
+              "pdf_url": null
+            },
+            {
+              "no": 7,
+              "title": "Picture description (Days 91-96)",
+              "pdf_url": null
+            },
+            {
+              "no": 8,
+              "title": "Good Morning (Days 97-102)",
+              "pdf_url": null
+            },
+            {
+              "no": 9,
+              "title": "Myself (Days 103-110)",
+              "pdf_url": null
+            },
+            {
+              "no": 10,
+              "title": "A Fair (Days 111-117)",
+              "pdf_url": null
+            },
+            {
+              "no": 11,
+              "title": "Lovely Teacher (Days 118-123)",
+              "pdf_url": null
+            },
+            {
+              "no": 12,
+              "title": "Golu Goes to the Zoo (Days 124-129)",
+              "pdf_url": null
+            },
+            {
+              "no": 13,
+              "title": "People Who Help Us (Days 133-138)",
+              "pdf_url": null
+            },
+            {
+              "no": 14,
+              "title": "Little Flowers (Days 139-144)",
+              "pdf_url": null
+            },
+            {
+              "no": 15,
+              "title": "Animals Which Help Us (from Day 145)",
+              "pdf_url": null
+            },
+            {
+              "no": 16,
+              "title": "The Milkman's Cow (Days 154-159)",
+              "pdf_url": null
+            },
+            {
+              "no": 17,
+              "title": "Be Ahead (Days 160-165)",
+              "pdf_url": null
+            },
+            {
+              "no": 18,
+              "title": "Birds and Their Nests (Days 166-171)",
+              "pdf_url": null
+            },
+            {
+              "no": 19,
+              "title": "Worksheets from Day 172",
+              "pdf_url": null
+            },
+            {
+              "no": 20,
+              "title": "Appendix, English activities",
+              "pdf_url": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class": 3,
+      "subjects": [
+        {
+          "subject": "हिंदी",
+          "book": "कोंपल भाग-1",
+          "official_url": "http://bepclots.bihar.gov.in/category/class-iii",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "प्रार्थना",
+              "pdf_url": null
+            },
+            {
+              "no": 2,
+              "title": "प्रतीक्षा",
+              "pdf_url": null
+            },
+            {
+              "no": 3,
+              "title": "मेरा गाँव",
+              "pdf_url": null
+            },
+            {
+              "no": 4,
+              "title": "बब्बन बंदर",
+              "pdf_url": null
+            },
+            {
+              "no": 5,
+              "title": "खूब मजे हैं मौसम के",
+              "pdf_url": null
+            },
+            {
+              "no": 6,
+              "title": "जंगल में सभा",
+              "pdf_url": null
+            },
+            {
+              "no": 7,
+              "title": "फुलवारी",
+              "pdf_url": null
+            },
+            {
+              "no": 8,
+              "title": "रक्षाबंधन",
+              "pdf_url": null
+            },
+            {
+              "no": 9,
+              "title": "तिरंगा",
+              "pdf_url": null
+            },
+            {
+              "no": 10,
+              "title": "कौवा और साँप",
+              "pdf_url": null
+            },
+            {
+              "no": 11,
+              "title": "उल्टा-पुल्टा",
+              "pdf_url": null
+            },
+            {
+              "no": 12,
+              "title": "गांधी जी की कहानी चित्रों की जुबानी",
+              "pdf_url": null
+            },
+            {
+              "no": 13,
+              "title": "राजगीर",
+              "pdf_url": null
+            },
+            {
+              "no": 14,
+              "title": "दीप जले",
+              "pdf_url": null
+            },
+            {
+              "no": 15,
+              "title": "साहसी इंदिरा",
+              "pdf_url": null
+            },
+            {
+              "no": 16,
+              "title": "गंगा नदी",
+              "pdf_url": null
+            },
+            {
+              "no": 17,
+              "title": "बैलगाड़ी का दाम",
+              "pdf_url": null
+            },
+            {
+              "no": 18,
+              "title": "हम सब",
+              "pdf_url": null
+            },
+            {
+              "no": 19,
+              "title": "कुत्ते की कहानी",
+              "pdf_url": null
+            },
+            {
+              "no": 20,
+              "title": "खेल-खेल में",
+              "pdf_url": null
+            }
+          ]
+        },
+        {
+          "subject": "गणित",
+          "book": "गणित भाग-3",
+          "official_url": "http://bepclots.bihar.gov.in/category/class-iii",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "ज्यामिति",
+              "pdf_url": null
+            },
+            {
+              "no": 2,
+              "title": "संख्याएँ",
+              "pdf_url": null
+            },
+            {
+              "no": 3,
+              "title": "जोड़-घटाव",
+              "pdf_url": null
+            },
+            {
+              "no": 4,
+              "title": "गुणा",
+              "pdf_url": null
+            },
+            {
+              "no": 5,
+              "title": "भाग",
+              "pdf_url": null
+            },
+            {
+              "no": 6,
+              "title": "भिन्न संख्याएँ",
+              "pdf_url": null
+            },
+            {
+              "no": 7,
+              "title": "मुद्रा",
+              "pdf_url": null
+            },
+            {
+              "no": 8,
+              "title": "लम्बाई",
+              "pdf_url": null
+            },
+            {
+              "no": 9,
+              "title": "भार",
+              "pdf_url": null
+            },
+            {
+              "no": 10,
+              "title": "धारिता",
+              "pdf_url": null
+            },
+            {
+              "no": 11,
+              "title": "समय",
+              "pdf_url": null
+            },
+            {
+              "no": 12,
+              "title": "पैटर्न",
+              "pdf_url": null
+            },
+            {
+              "no": 13,
+              "title": "आँकड़ों का चित्रात्मक निरूपण",
+              "pdf_url": null
+            }
+          ]
+        },
+        {
+          "subject": "English",
+          "book": "Blossom Part-III",
+          "official_url": "http://bepclots.bihar.gov.in/category/class-iii",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "This Is the Way",
+              "pdf_url": null
+            },
+            {
+              "no": 2,
+              "title": "Murli's Mango Tree",
+              "pdf_url": null
+            },
+            {
+              "no": 3,
+              "title": "One Little Kitten",
+              "pdf_url": null
+            },
+            {
+              "no": 4,
+              "title": "Who's Afraid of the Cat?",
+              "pdf_url": null
+            },
+            {
+              "no": 5,
+              "title": "The Old Rabbit",
+              "pdf_url": null
+            },
+            {
+              "no": 6,
+              "title": "Upside Down",
+              "pdf_url": null
+            },
+            {
+              "no": 7,
+              "title": "The Tiger and the Mosquito",
+              "pdf_url": null
+            },
+            {
+              "no": 8,
+              "title": "Kith-Kith",
+              "pdf_url": null
+            },
+            {
+              "no": 9,
+              "title": "Cats",
+              "pdf_url": null
+            },
+            {
+              "no": 10,
+              "title": "I Can Dance",
+              "pdf_url": null
+            },
+            {
+              "no": 11,
+              "title": "Unity Is Strength",
+              "pdf_url": null
+            },
+            {
+              "no": 12,
+              "title": "A Picnic",
+              "pdf_url": null
+            },
+            {
+              "no": 13,
+              "title": "Mice",
+              "pdf_url": null
+            },
+            {
+              "no": 14,
+              "title": "Now the Road Will Be Fine",
+              "pdf_url": null
+            },
+            {
+              "no": 15,
+              "title": "The Phone Call",
+              "pdf_url": null
+            },
+            {
+              "no": 16,
+              "title": "Munia Goes to School",
+              "pdf_url": null
+            },
+            {
+              "no": 17,
+              "title": "Gonu and Bhonu",
+              "pdf_url": null
+            }
+          ]
+        },
+        {
+          "subject": "पर्यावरण",
+          "book": "पर्यावरण और हम भाग-1",
+          "official_url": "http://bepclots.bihar.gov.in/category/class-iii",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "चाचा की शादी",
+              "pdf_url": null
+            },
+            {
+              "no": 2,
+              "title": "हमारा परिवार",
+              "pdf_url": null
+            },
+            {
+              "no": 3,
+              "title": "जीव-जन्तुओं की दुनिया",
+              "pdf_url": null
+            },
+            {
+              "no": 4,
+              "title": "रंग-बिरंगे पंख",
+              "pdf_url": null
+            },
+            {
+              "no": 5,
+              "title": "पेड़-पौधों से दोस्ती",
+              "pdf_url": null
+            },
+            {
+              "no": 6,
+              "title": "पत्ता हूँ मैं हरा-हरा",
+              "pdf_url": null
+            },
+            {
+              "no": 7,
+              "title": "तरह-तरह के भोजन",
+              "pdf_url": null
+            },
+            {
+              "no": 8,
+              "title": "कुछ कच्चा कुछ पका हुआ",
+              "pdf_url": null
+            },
+            {
+              "no": 9,
+              "title": "पकायेंगे-खायेंगे",
+              "pdf_url": null
+            },
+            {
+              "no": 10,
+              "title": "घर को जानें",
+              "pdf_url": null
+            },
+            {
+              "no": 11,
+              "title": "दीपावली की तैयारी",
+              "pdf_url": null
+            },
+            {
+              "no": 12,
+              "title": "किस ओर क्या",
+              "pdf_url": null
+            },
+            {
+              "no": 13,
+              "title": "स्कूल के आस-पास",
+              "pdf_url": null
+            },
+            {
+              "no": 14,
+              "title": "पानी",
+              "pdf_url": null
+            },
+            {
+              "no": 15,
+              "title": "दानापुर से गौरा तक",
+              "pdf_url": null
+            },
+            {
+              "no": 16,
+              "title": "चिट्ठी का सफर",
+              "pdf_url": null
+            },
+            {
+              "no": 17,
+              "title": "कपड़े तरह-तरह के",
+              "pdf_url": null
+            },
+            {
+              "no": 18,
+              "title": "तेरी मेरी उछल-कूद",
+              "pdf_url": null
+            },
+            {
+              "no": 19,
+              "title": "कोशिश करके देख लें",
+              "pdf_url": null
+            },
+            {
+              "no": 20,
+              "title": "आओ खेलें मिट्टी से",
+              "pdf_url": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class": 4,
+      "subjects": [
+        {
+          "subject": "हिंदी",
+          "book": "कोंपल भाग-2",
+          "official_url": "http://bepclots.bihar.gov.in/",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "याद तुम्हारी आती है",
+              "pdf_url": null
+            },
+            {
+              "no": 2,
+              "title": "चार मित्र",
+              "pdf_url": null
+            },
+            {
+              "no": 3,
+              "title": "घर प्यारा",
+              "pdf_url": null
+            },
+            {
+              "no": 4,
+              "title": "बिल्ली का पंजा",
+              "pdf_url": null
+            },
+            {
+              "no": 5,
+              "title": "घाघ-भड्डरी",
+              "pdf_url": null
+            },
+            {
+              "no": 6,
+              "title": "सेर को सवा सेर",
+              "pdf_url": null
+            },
+            {
+              "no": 7,
+              "title": "सीखो",
+              "pdf_url": null
+            },
+            {
+              "no": 8,
+              "title": "सुनीता की पहिया कुर्सी",
+              "pdf_url": null
+            },
+            {
+              "no": 9,
+              "title": "हमारा आहार",
+              "pdf_url": null
+            },
+            {
+              "no": 10,
+              "title": "तीन बुद्धिमान",
+              "pdf_url": null
+            },
+            {
+              "no": 11,
+              "title": "टेसू राजा",
+              "pdf_url": null
+            },
+            {
+              "no": 12,
+              "title": "ऐसे थे बापू",
+              "pdf_url": null
+            },
+            {
+              "no": 13,
+              "title": "चाचा का पत्र",
+              "pdf_url": null
+            },
+            {
+              "no": 14,
+              "title": "बिजूका",
+              "pdf_url": null
+            },
+            {
+              "no": 15,
+              "title": "शूलपाणि",
+              "pdf_url": null
+            },
+            {
+              "no": 16,
+              "title": "साहसी ऋचा",
+              "pdf_url": null
+            },
+            {
+              "no": 17,
+              "title": "बल्ब",
+              "pdf_url": null
+            },
+            {
+              "no": 18,
+              "title": "बौना हुआ पहाड़",
+              "pdf_url": null
+            },
+            {
+              "no": 19,
+              "title": "सुबह",
+              "pdf_url": null
+            },
+            {
+              "no": 20,
+              "title": "पत्तियों का चिड़ियाघर",
+              "pdf_url": null
+            },
+            {
+              "no": 21,
+              "title": "बरगद का पेड़",
+              "pdf_url": null
+            }
+          ]
+        },
+        {
+          "subject": "गणित",
+          "book": "गणित भाग-4",
+          "official_url": "http://bepclots.bihar.gov.in/",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "संख्याओं का मेला",
+              "pdf_url": null
+            },
+            {
+              "no": 2,
+              "title": "जोड़ना",
+              "pdf_url": null
+            },
+            {
+              "no": 3,
+              "title": "घटाना",
+              "pdf_url": null
+            },
+            {
+              "no": 4,
+              "title": "गुणा",
+              "pdf_url": null
+            },
+            {
+              "no": 5,
+              "title": "भाग",
+              "pdf_url": null
+            },
+            {
+              "no": 6,
+              "title": "मुद्रा",
+              "pdf_url": null
+            },
+            {
+              "no": 7,
+              "title": "भिन्नात्मक संख्याएँ",
+              "pdf_url": null
+            },
+            {
+              "no": 8,
+              "title": "सममिति",
+              "pdf_url": null
+            },
+            {
+              "no": 9,
+              "title": "मापन (लम्बाई)",
+              "pdf_url": null
+            },
+            {
+              "no": 10,
+              "title": "भार",
+              "pdf_url": null
+            },
+            {
+              "no": 11,
+              "title": "धारिता",
+              "pdf_url": null
+            },
+            {
+              "no": 12,
+              "title": "समय",
+              "pdf_url": null
+            },
+            {
+              "no": 13,
+              "title": "टाइलीकरण",
+              "pdf_url": null
+            },
+            {
+              "no": 14,
+              "title": "परिमाप एवं क्षेत्रफल",
+              "pdf_url": null
+            },
+            {
+              "no": 15,
+              "title": "आँकड़ों का खेल",
+              "pdf_url": null
+            },
+            {
+              "no": 16,
+              "title": "आकृतियाँ",
+              "pdf_url": null
+            },
+            {
+              "no": 17,
+              "title": "पैटर्न",
+              "pdf_url": null
+            }
+          ]
+        },
+        {
+          "subject": "English",
+          "book": "Blossom Part-IV",
+          "official_url": "https://bepclots.bihar.gov.in/class-4-english-blossom-iv/",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "I Love Grandma",
+              "pdf_url": null
+            },
+            {
+              "no": 2,
+              "title": "Our Home",
+              "pdf_url": null
+            },
+            {
+              "no": 3,
+              "title": "Vikram, the Wise King",
+              "pdf_url": null
+            },
+            {
+              "no": 4,
+              "title": "Let Me Dial",
+              "pdf_url": null
+            },
+            {
+              "no": 5,
+              "title": "Heera and Moti",
+              "pdf_url": null
+            },
+            {
+              "no": 6,
+              "title": "The Boy Who Cried Wolf",
+              "pdf_url": null
+            },
+            {
+              "no": 7,
+              "title": "The Quarrel",
+              "pdf_url": null
+            },
+            {
+              "no": 8,
+              "title": "Our National Flag",
+              "pdf_url": null
+            },
+            {
+              "no": 9,
+              "title": "Our Festivals",
+              "pdf_url": null
+            },
+            {
+              "no": 10,
+              "title": "Work Will Bring Its Own Rewards",
+              "pdf_url": null
+            },
+            {
+              "no": 11,
+              "title": "Asserting Voice",
+              "pdf_url": null
+            },
+            {
+              "no": 12,
+              "title": "From an Illiterate Village Girl to a Teacher",
+              "pdf_url": null
+            },
+            {
+              "no": 13,
+              "title": "The Little Red Hen",
+              "pdf_url": null
+            },
+            {
+              "no": 14,
+              "title": "He Leaves the Nest",
+              "pdf_url": null
+            },
+            {
+              "no": 15,
+              "title": "Computer",
+              "pdf_url": null
+            },
+            {
+              "no": 16,
+              "title": "Dirt and Flies",
+              "pdf_url": null
+            }
+          ]
+        },
+        {
+          "subject": "पर्यावरण",
+          "book": "पर्यावरण और हम भाग-2",
+          "official_url": "http://bepclots.bihar.gov.in/",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "रंग-बिरंगे खिलते फूल",
+              "pdf_url": null
+            },
+            {
+              "no": 2,
+              "title": "कोई देता अंडे, कोई देता बच्चे",
+              "pdf_url": null
+            },
+            {
+              "no": 3,
+              "title": "हड़बड़ में गड़बड़",
+              "pdf_url": null
+            },
+            {
+              "no": 4,
+              "title": "त्योहार और भोजन",
+              "pdf_url": null
+            },
+            {
+              "no": 5,
+              "title": "स्वाद अलग-अलग",
+              "pdf_url": null
+            },
+            {
+              "no": 6,
+              "title": "हरियाली और हम",
+              "pdf_url": null
+            },
+            {
+              "no": 7,
+              "title": "जड़ों की पकड़",
+              "pdf_url": null
+            },
+            {
+              "no": 8,
+              "title": "देख तमाशा",
+              "pdf_url": null
+            },
+            {
+              "no": 9,
+              "title": "जब मामाजी घर आए",
+              "pdf_url": null
+            },
+            {
+              "no": 10,
+              "title": "छठ पर्व और बच्चे",
+              "pdf_url": null
+            },
+            {
+              "no": 11,
+              "title": "आओ बनाएँ नक्शा",
+              "pdf_url": null
+            },
+            {
+              "no": 12,
+              "title": "अपना प्यारा घर",
+              "pdf_url": null
+            },
+            {
+              "no": 13,
+              "title": "खेत से घर तक",
+              "pdf_url": null
+            },
+            {
+              "no": 14,
+              "title": "बालमेला और खेल",
+              "pdf_url": null
+            },
+            {
+              "no": 15,
+              "title": "आस-पास की सफाई",
+              "pdf_url": null
+            },
+            {
+              "no": 16,
+              "title": "मीठा-मीठा शहद",
+              "pdf_url": null
+            },
+            {
+              "no": 17,
+              "title": "तरह-तरह के पक्षी",
+              "pdf_url": null
+            },
+            {
+              "no": 18,
+              "title": "जंगल में पिकनिक",
+              "pdf_url": null
+            },
+            {
+              "no": 19,
+              "title": "ककोलत से कन्याकुमारी",
+              "pdf_url": null
+            },
+            {
+              "no": 20,
+              "title": "हमारे मददगार – कामगार",
+              "pdf_url": null
+            },
+            {
+              "no": 21,
+              "title": "तरह-तरह के घर",
+              "pdf_url": null
+            },
+            {
+              "no": 22,
+              "title": "अजय जब गाँव लौटे",
+              "pdf_url": null
+            },
+            {
+              "no": 23,
+              "title": "आस-पास की खोज-खबर",
+              "pdf_url": null
+            },
+            {
+              "no": 24,
+              "title": "चिड़ियाघर की सैर",
+              "pdf_url": null
+            },
+            {
+              "no": 25,
+              "title": "बंटी का सफर",
+              "pdf_url": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class": 5,
+      "subjects": [
+        {
+          "subject": "हिंदी",
+          "book": "कोंपल भाग-3",
+          "official_url": "https://bepclots.bihar.gov.in/category/class-v",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "हिंद देश के निवासी",
+              "pdf_url": null
+            },
+            {
+              "no": 2,
+              "title": "टिपटिपवा",
+              "pdf_url": null
+            },
+            {
+              "no": 3,
+              "title": "हुआ यूँ कि",
+              "pdf_url": null
+            },
+            {
+              "no": 4,
+              "title": "चाँद का कुर्ता",
+              "pdf_url": null
+            },
+            {
+              "no": 5,
+              "title": "म्यान का रंग",
+              "pdf_url": null
+            },
+            {
+              "no": 6,
+              "title": "उपकार का बदला",
+              "pdf_url": null
+            },
+            {
+              "no": 7,
+              "title": "चतुर चित्रकार",
+              "pdf_url": null
+            },
+            {
+              "no": 8,
+              "title": "ननकू",
+              "pdf_url": null
+            },
+            {
+              "no": 9,
+              "title": "ममता की मूर्ति",
+              "pdf_url": null
+            },
+            {
+              "no": 10,
+              "title": "आया बादल",
+              "pdf_url": null
+            },
+            {
+              "no": 11,
+              "title": "एक पत्र की आत्मकथा",
+              "pdf_url": null
+            },
+            {
+              "no": 12,
+              "title": "कविता का कमाल",
+              "pdf_url": null
+            },
+            {
+              "no": 13,
+              "title": "कदम्ब का पेड़",
+              "pdf_url": null
+            },
+            {
+              "no": 14,
+              "title": "दोहे",
+              "pdf_url": null
+            },
+            {
+              "no": 15,
+              "title": "चिट्ठी आई है",
+              "pdf_url": null
+            },
+            {
+              "no": 16,
+              "title": "मरता क्या न करता",
+              "pdf_url": null
+            },
+            {
+              "no": 17,
+              "title": "बिना जड़ का पेड़",
+              "pdf_url": null
+            },
+            {
+              "no": 18,
+              "title": "आजादी में जीवन",
+              "pdf_url": null
+            },
+            {
+              "no": 19,
+              "title": "अँधेर नगरी",
+              "pdf_url": null
+            },
+            {
+              "no": 20,
+              "title": "क्यों",
+              "pdf_url": null
+            },
+            {
+              "no": 21,
+              "title": "ईद",
+              "pdf_url": null
+            },
+            {
+              "no": 22,
+              "title": "परीक्षा",
+              "pdf_url": null
+            },
+            {
+              "no": 23,
+              "title": "मिथिला-चित्रकला",
+              "pdf_url": null
+            }
+          ]
+        },
+        {
+          "subject": "गणित",
+          "book": "गणित भाग-5",
+          "official_url": "https://bepclots.bihar.gov.in/class-v-mathematics/",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "संख्याओं का मेला",
+              "pdf_url": null
+            },
+            {
+              "no": 2,
+              "title": "जोड़-घटाव",
+              "pdf_url": null
+            },
+            {
+              "no": 3,
+              "title": "गुणा-भाग",
+              "pdf_url": null
+            },
+            {
+              "no": 4,
+              "title": "गुणज तथा गुणनखंड",
+              "pdf_url": null
+            },
+            {
+              "no": 5,
+              "title": "भिन्न एवं दशमलव भिन्न",
+              "pdf_url": null
+            },
+            {
+              "no": 6,
+              "title": "मुद्रा एवं बैंकिंग",
+              "pdf_url": null
+            },
+            {
+              "no": 7,
+              "title": "कोण",
+              "pdf_url": null
+            },
+            {
+              "no": 8,
+              "title": "सममिति",
+              "pdf_url": null
+            },
+            {
+              "no": 9,
+              "title": "आकृतियाँ",
+              "pdf_url": null
+            },
+            {
+              "no": 10,
+              "title": "मापन की इकाइयाँ",
+              "pdf_url": null
+            },
+            {
+              "no": 11,
+              "title": "परिमाप एवं क्षेत्रफल",
+              "pdf_url": null
+            },
+            {
+              "no": 12,
+              "title": "आयतन",
+              "pdf_url": null
+            },
+            {
+              "no": 13,
+              "title": "समय",
+              "pdf_url": null
+            },
+            {
+              "no": 14,
+              "title": "आँकड़ों का खेल",
+              "pdf_url": null
+            },
+            {
+              "no": 15,
+              "title": "पैटर्न",
+              "pdf_url": null
+            }
+          ]
+        },
+        {
+          "subject": "English",
+          "book": "Blossom Part-V",
+          "official_url": "https://bepclots.bihar.gov.in/class-v-blossom-class-5-english-blossom-part-v/",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "Nobody's Friend",
+              "pdf_url": null
+            },
+            {
+              "no": 2,
+              "title": "The Smell of the Bread and the Sound of Money",
+              "pdf_url": null
+            },
+            {
+              "no": 3,
+              "title": "The House Sparrow",
+              "pdf_url": null
+            },
+            {
+              "no": 4,
+              "title": "Day by Day I Float My Paper Boats",
+              "pdf_url": null
+            },
+            {
+              "no": 5,
+              "title": "An Act of Bravery",
+              "pdf_url": null
+            },
+            {
+              "no": 6,
+              "title": "The Old Man and His Grandson",
+              "pdf_url": null
+            },
+            {
+              "no": 7,
+              "title": "Lovely Moon",
+              "pdf_url": null
+            },
+            {
+              "no": 8,
+              "title": "The Arab and His Camel",
+              "pdf_url": null
+            },
+            {
+              "no": 9,
+              "title": "Birbal's Wit",
+              "pdf_url": null
+            },
+            {
+              "no": 10,
+              "title": "The Ant and the Grasshopper",
+              "pdf_url": null
+            },
+            {
+              "no": 11,
+              "title": "My Miracle Mother",
+              "pdf_url": null
+            },
+            {
+              "no": 12,
+              "title": "Jesus to Supper",
+              "pdf_url": null
+            },
+            {
+              "no": 13,
+              "title": "Day Dream",
+              "pdf_url": null
+            },
+            {
+              "no": 14,
+              "title": "Three Little Pigs",
+              "pdf_url": null
+            },
+            {
+              "no": 15,
+              "title": "The Blind Beggar",
+              "pdf_url": null
+            },
+            {
+              "no": 16,
+              "title": "The Crow",
+              "pdf_url": null
+            },
+            {
+              "no": 17,
+              "title": "The Crocodile's Advice",
+              "pdf_url": null
+            },
+            {
+              "no": 18,
+              "title": "Read and Enjoy",
+              "pdf_url": null
+            }
+          ]
+        },
+        {
+          "subject": "पर्यावरण",
+          "book": "पर्यावरण और हम भाग-3",
+          "official_url": "https://bepclots.bihar.gov.in/category/class-v",
+          "chapters": [
+            {
+              "no": 1,
+              "title": "पटना से नाथुला की यात्रा",
+              "pdf_url": null
+            },
+            {
+              "no": 2,
+              "title": "खेल",
+              "pdf_url": null
+            },
+            {
+              "no": 3,
+              "title": "बीजों का बिखरना",
+              "pdf_url": null
+            },
+            {
+              "no": 4,
+              "title": "मेरा बगीचा",
+              "pdf_url": null
+            },
+            {
+              "no": 5,
+              "title": "ऐतिहासिक स्मारक",
+              "pdf_url": null
+            },
+            {
+              "no": 6,
+              "title": "सिंचाई के साधन",
+              "pdf_url": null
+            },
+            {
+              "no": 7,
+              "title": "जितना खाओ: उतना पकाओ",
+              "pdf_url": null
+            },
+            {
+              "no": 8,
+              "title": "रॉस की जंग मलेरिया के संग",
+              "pdf_url": null
+            },
+            {
+              "no": 9,
+              "title": "मैंने नक्शा बनाया",
+              "pdf_url": null
+            },
+            {
+              "no": 10,
+              "title": "हमारी फसलें: हमारा खान-पान",
+              "pdf_url": null
+            },
+            {
+              "no": 11,
+              "title": "जन्तु-जगत: सुरक्षा और संरक्षण",
+              "pdf_url": null
+            },
+            {
+              "no": 12,
+              "title": "मान गए लोहा",
+              "pdf_url": null
+            },
+            {
+              "no": 13,
+              "title": "पानी और हम",
+              "pdf_url": null
+            },
+            {
+              "no": 14,
+              "title": "सूरज एक काम अनेक",
+              "pdf_url": null
+            },
+            {
+              "no": 15,
+              "title": "हमारा जंगल",
+              "pdf_url": null
+            },
+            {
+              "no": 16,
+              "title": "चलो सर्वे करें",
+              "pdf_url": null
+            },
+            {
+              "no": 17,
+              "title": "रामू काका की दुकान",
+              "pdf_url": null
+            },
+            {
+              "no": 18,
+              "title": "आवास",
+              "pdf_url": null
+            },
+            {
+              "no": 19,
+              "title": "तरह-तरह के व्यवसाय",
+              "pdf_url": null
+            },
+            {
+              "no": 20,
+              "title": "रायपुरवाले चाचा की शादी",
+              "pdf_url": null
+            },
+            {
+              "no": 21,
+              "title": "लकी जब बीमार पड़ा",
+              "pdf_url": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

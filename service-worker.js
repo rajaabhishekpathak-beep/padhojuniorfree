@@ -1,6 +1,6 @@
 // Padho Junior Free - offline support (PWA)
 // Bump VERSION when the cached file list changes.
-const VERSION = 'v2';
+const VERSION = 'v3';
 const CACHE = 'padho-junior-' + VERSION;
 
 const CORE = [
@@ -17,14 +17,18 @@ const CORE = [
 // can never stop the whole offline install.
 const AUDIO = [
   'audio/bihar-board-update.mp3',
-  'audio/dimag-tez.mp3',
+  'audio/dimag-intro.mp3',
   'audio/feedback-intro.mp3',
   'audio/gyan-intro.mp3',
   'audio/home-intro.mp3',
+  'audio/maza-kahani-intro.mp3',
+  'audio/maza-kavita-intro.mp3',
   'audio/padhai-intro.mp3',
   'audio/quiz-intro.mp3',
-  'audio/roj-thoda-sikho.mp3',
-  'audio/surakshit-internet.mp3',
+  'audio/roj-samanya-gyan-intro.mp3',
+  'audio/roj-word-meaning-intro.mp3',
+  'audio/sarkari-pustakein-intro.mp3',
+  'audio/surakshit-shanivar-intro.mp3',
   'audio/whiteboard-intro.mp3'
 ];
 

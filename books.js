@@ -3,7 +3,7 @@
 'use strict';
 var style = document.createElement('style');
 style.textContent = [
-'#gov-books{max-width:900px;margin:0 auto;padding:16px 14px 110px}',
+'#gov-books{max-width:900px;margin:0 auto;padding:16px 14px 84px}',
 '#gov-books h2{font-size:1.5rem;margin:8px 0 6px}',
 '#gov-books .gb-sub{opacity:.85;margin:0 0 14px;line-height:1.5}',
 '#gov-books .gb-classes{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}',
@@ -101,7 +101,7 @@ var main=document.querySelector('main')||document.getElementById('app')||documen
 if(!nav||document.getElementById('gov-books-btn'))return;
 var panel=document.createElement('section');
 panel.id='gov-books';panel.style.display='none';
-panel.innerHTML='<h2>बिहार सरकार की पुस्तकें — कक्षा 1 से 5</h2><div class="card" style="text-align:center"><p style="margin:0 0 8px;font-weight:800">🎧 सुनिए — सरकारी पुस्तकें (lady voice)</p><audio controls preload="none" style="width:100%;max-width:520px" onplay="document.querySelectorAll(&quot;audio&quot;).forEach(a=>{if(a!==this)a.pause()})" src="audio/sarkari-pustakein-intro.mp3"></audio></div>'
+panel.innerHTML='<h2>बिहार सरकार की पुस्तकें — कक्षा 1 से 5</h2><div class="card" style="text-align:center"><p style="margin:0 0 8px;font-weight:800">🎧 सुनिए — सरकारी पुस्तकें </p><audio controls preload="none" style="width:100%;max-width:520px" onplay="document.querySelectorAll(&quot;audio&quot;).forEach(a=>{if(a!==this)a.pause()})" src="audio/sarkari-pustakein-intro.mp3"></audio></div>'
 +'<p class="gb-sub">ये अध्याय बिहार सरकार (BSTBPC / e-LOTS) की सरकारी पुस्तकों से लिए गए हैं। अपनी कक्षा चुनो, अध्याय खोलो और मज़ेदार Activity करो! 📚</p>'
 +'<input class="gb-search" type="search" placeholder="🔍 अध्याय खोजो… (जैसे: पानी, जोड़, कहानी)" aria-label="अध्याय खोजो">'
 +'<div class="gb-classes"></div><p class="gb-count"></p><div class="gb-list">लोड हो रहा है…</div>';
